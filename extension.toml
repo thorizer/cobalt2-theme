@@ -1,0 +1,10 @@
+id = "cobalt2-theme"
+name = "Cobalt2 Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wes Bos (ported to Zed by thorizer)"]
+description = "Cobalt2 theme for Zed, based on the VSCode Cobalt2 theme by Wes Bos"
+repository = "https://github.com/thorizer/cobalt2-theme"
+
+[themes]
+path = "themes/cobalt2.json"
